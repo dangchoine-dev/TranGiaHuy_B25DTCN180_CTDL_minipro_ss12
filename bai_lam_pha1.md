@@ -3,7 +3,7 @@
 - **Mã đề:** H02
 - **Họ tên:** Trần Gia Huy
 - **Lớp:** CNTT4
-- **Link repository:**
+- **Link repository:** https://github.com/dangchoine-dev/TranGiaHuy_B25DTCN180_CTDL_minipro_ss12
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Phiên bản Python (gõ `python --version`):** Python 3.14.5
 
